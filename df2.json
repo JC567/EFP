@@ -1,0 +1,1 @@
+{"name":"b公司","alias":"b公司","refTableAlias":"b","formula":"SUBSTRING_AFTER(b.交易机构,\"公司\")","description":"从交易机构提取支行名称","sortOrder":1}

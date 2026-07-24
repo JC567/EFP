@@ -1,0 +1,1 @@
+{"name":"a机构","alias":"a机构","refTableAlias":"a","formula":"VLOOKUP(\"机构\",\"c\",\"网点\",a公司)","description":"根据网点从C表查询机构","sortOrder":2}
